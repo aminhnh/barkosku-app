@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- API 31+'s SplashScreen defaults windowSplashScreenBackground to white, leaving a
+         visible white ring around the launcher icon's own colored background. Matching it to
+         @color/ic_launcher_background makes the two blend into one solid color. -->
+    <style name="Theme.Barkosku" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowSplashScreenBackground">@color/ic_launcher_background</item>
+    </style>
+</resources>

@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">Barkosku</string>
+    <string name="onboarding_title_1">Jual barang\nbekas kosmu</string>
+    <string name="onboarding_subtitle_1">dengan mudah</string>
+    <string name="onboarding_title_2">Belanja barang\nbekas kos</string>
+    <string name="onboarding_subtitle_2">sesuai yang kamu mau</string>
+    <string name="onboarding_title_3">Transaksi yang\nmudah</string>
+    <string name="onboarding_subtitle_3">Transaksi langsung antar\npenjual dan pembeli</string>
+    <string name="onboarding_next_button_description">Navigate to next page.</string>
+
+    <string name="button_back">Back button</string>
+
+    <string name="page_title_onboarding">Onboarding</string>
+    <string name="page_title_signup">Daftar</string>
+    <string name="page_title_login">Masuk</string>
+    <string name="page_title_lokasi_penjual">Lokasi Penjual</string>
+    <string name="page_title_location_picker">Pilih Lokasi</string>
+    <string name="page_title_home">Home</string>
+    <string name="page_title_chat">Chat</string>
+    <string name="page_title_post_ads">Jual</string>
+    <string name="page_title_my_ads">Iklanku</string>
+    <string name="page_title_my_account">Akun</string>
+    <string name="page_title_favourite">Favorit</string>
+    <string name="page_title_notifikasi">Notifikasi</string>
+    <string name="page_title_item_detail">Detail Produk</string>
+    <string name="page_title_buat_diskusi">Buat Diskusi</string>
+    <string name="page_title_semua_diskusi">Diskusi Produk</string>
+    <string name="page_title_seller_chat">Chat Penjual</string>
+    <string name="page_title_statistik">Statistik</string>
+    <string name="page_title_daftar_iklan">Daftar Iklan</string>
+    <string name="page_title_seller_profile">Profil Toko</string>
+    <string name="page_title_tambah_iklan">Iklan Produk</string>
+    <string name="page_title_pilih_kategori">Pilih Kategori</string>
+    <string name="page_title_pilih_sub_kategori">Pilih Sub Kategori</string>
+    <string name="page_title_ubah_profil">Ubah Profil</string>
+    <string name="page_title_ulasan">Ulasan</string>
+    <string name="page_title_ubah_iklan">Ubah Iklan</string>
+    <string name="page_title_ubah_informasi_penjual">Ubah Informasi Penjual</string>
+    <string name="page_title_pusat_bantuan">Pusat Bantuan</string>
+    <string name="page_title_hubungi_kami">Hubungi Kami</string>
+    <string name="page_title_tentang_barkosku">Tentang BarkosKu</string>
+
+    <string name="category_title_1">Fashion\nPria</string>
+    <string name="category_title_2">Fashion\nWanita</string>
+    <string name="category_title_3">Handphone\n&amp; Tablet</string>
+    <string name="category_title_4">Komputer\n&amp; Laptop</string>
+    <string name="category_title_5">Elektronik</string>
+    <string name="category_title_6">Perabot\nKos</string>
+    <string name="category_title_7">Peralatan\nDapur</string>
+    <string name="category_title_8">Fotografi\n&amp; Kerajinan</string>
+    <string name="category_title_9">Olahraga\n&amp; Hobi</string>
+    <string name="category_title_10">Sepeda\nMotor</string>
+    <string name="category_title_11">Ibu\n&amp; Bayi</string>
+    <string name="category_title_12">Alat Tulis\n&amp; Buku</string>
+    <string name="category_title_13">Sepatu\n&amp; Sandal</string>
+    <string name="category_title_14">Aksesoris\n&amp; Jam</string>
+    <string name="category_title_15">Tiket\n&amp; Atraksi</string>
+
+    <string name="category_title_lainnya">Kategori\nLainnya</string>
+
+    <string name="popular_title_1">Tren Fashion</string>
+    <string name="popular_title_2">Super Kece</string>
+    <string name="popular_title_3">Gadgetin Aja</string>
+
+    <string name="m3c_date_input_headline">Tanggal yang dimasukkan</string>
+    <string name="m3c_date_input_headline_description">Tanggal yang dimasukkan: %1$s</string>
+    <string name="m3c_date_input_invalid_for_pattern">Tanggal tidak cocok dengan pola yang diharapkan: %1$s</string>
+    <string name="m3c_date_input_invalid_not_allowed">Tanggal tidak diizinkan: %1$s</string>
+    <string name="m3c_date_input_invalid_year_range">Tanggal di luar rentang tahun yang diharapkan %1$s - %2$s</string>
+    <string name="m3c_date_input_label">Tanggal</string>
+    <string name="m3c_date_input_no_input_description">Tidak ada</string>
+    <string name="m3c_date_input_title">Pilih tanggal</string>
+    <string name="m3c_date_picker_headline">Tanggal yang dipilih</string>
+    <string name="m3c_date_picker_headline_description">Pilihan saat ini: %1$s</string>
+    <string name="m3c_date_picker_navigate_to_year_description">Pilih tahun %1$s</string>
+    <string name="m3c_date_picker_no_selection_description">Tidak ada</string>
+    <string name="m3c_date_picker_scroll_to_earlier_years">Scroll untuk menampilkan tahun sebelumnya</string>
+    <string name="m3c_date_picker_scroll_to_later_years">Scroll untuk menampilkan tahun berikutnya</string>
+    <string name="m3c_date_picker_switch_to_calendar_mode">Beralih ke mode input kalender</string>
+    <string name="m3c_date_picker_switch_to_day_selection">Geser untuk memilih tahun, atau ketuk untuk beralih kembali ke pemilihan tanggal</string>
+    <string name="m3c_date_picker_switch_to_input_mode">Beralih ke mode input teks</string>
+    <string name="m3c_date_picker_switch_to_next_month">Ubah ke bulan berikutnya</string>
+    <string name="m3c_date_picker_switch_to_previous_month">Ubah ke bulan sebelumnya</string>
+    <string name="m3c_date_picker_switch_to_year_selection">Beralih ke memilih tahun</string>
+    <string name="m3c_date_picker_title">Pilih tanggal</string>
+    <string name="m3c_date_picker_today_description">Hari ini</string>
+    <string name="m3c_date_picker_year_picker_pane_title">Pemilih tahun terlihat</string>
+</resources>

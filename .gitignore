@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+.kotlin/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration
+local.properties
+
+# Signing
+keystore/
+keystore.properties
+*.jks
+*.keystore
+
+# Environment
+.env
+
+# Python
+__pycache__/
+.venv/
+
+# OS
+.DS_Store
